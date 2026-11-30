@@ -105,6 +105,30 @@ p {
   margin-bottom: 0;
 }
 
+.thank-you {
+  padding-block: 1.25rem 1.75rem;
+  text-align: center;
+}
+
+.panel p:last-child {
+  margin-bottom: 0;
+}
+
+.availability {
+  max-width: 52rem;
+  margin-inline: auto;
+}
+
+.availability h2 {
+  margin-bottom: 1.25rem;
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: 0.1rem;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.4rem;
+}
+
 .lead-text {
   color: var(--text);
   font-size: 1.15rem;
