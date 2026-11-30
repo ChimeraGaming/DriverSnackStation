@@ -1,67 +1,21 @@
 # Driver Snack Station
 
-🟢 [Live Site](https://chimeragaming.github.io/DriverSnackStation/)
+[Live Site](https://chimeragaming.github.io/DriverSnackStation/)
 
-This is a small mobile-first snack station site I made for the delivery drivers who stop at our home.
+A small, mobile-friendly thank you page for the delivery drivers who stop at our home.
 
-The goal was simple:
+The page features a Hatcher Pass banner, an invitation to grab a snack or drink, and a note explaining that availability varies with cost, schedules, and restocking.
 
-- give drivers a quick thank you page
-- let them grab a snack or drink
-- let them tell us what they took
-- let them suggest what we should stock next
-- keep the public side anonymous and simple
+## Files
 
-## Why I Made This
+- `index.html` — page content
+- `style.css` — layout and styling
+- `Images/HatcherPass.jpg` — banner image
 
-We like putting out snacks and drinks for the people delivering to our home. This site gives them an easy way to scan a QR code, see what is available, and leave quick feedback if they want to.
+## Preview
 
-I wanted it to feel personal, clean, and easy to use on a phone without looking like a big app.
-
-## What Drivers Can Do
-
-- see the current station status
-- pick snacks and drinks from simple dropdowns
-- add a missing snack if it is not listed
-- suggest new items
-- leave a short message
-- submit anonymously
-- view public trends once enough real data exists
-
-## Privacy
-
-This page does not ask drivers for an email address, phone number, or home address.
-
-Submissions can be anonymous. The public page only shows grouped totals, approved notes, and general trends.
-
-If someone types personal details into a note, those details are not meant to be shown publicly.
-
-## Admin Side
-
-There is also a simple admin page for me to:
-
-- review submissions
-- approve or hide snacks
-- merge duplicates
-- approve public comments
-- update the current station status
-- export feedback
-
-Current admin page:
-
-- `admin.html`
-
-This uses a simple passcode setup for now. Before serious long-term use, real auth should be added.
-
-## Main Files
-
-- `index.html`
-- `style.css`
-- `script.js`
-- `admin.html`
-- `admin.js`
-- `supabase-schema.sql`
+Open `index.html` in a browser. No build step or backend setup is required.
 
 ## QR Code
 
-Once the live site is up, the public page URL can be turned into a QR code and placed at the snack station so drivers can open it quickly from their phones.
+The public page URL can be turned into a QR code and placed at the snack station so drivers can open it quickly from their phones.
